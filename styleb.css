@@ -1,0 +1,55 @@
+.todo-container {
+    max-width: 600px;
+    margin: 40px auto; /* 調整上下間距 */
+    padding: 20px;
+    text-align: center;
+    font-family: Arial, sans-serif;
+}
+
+/* 讓輸入框和按鈕更好看一點 */
+#todo-input, #todo-time, button {
+    padding: 8px;
+    margin: 5px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+}
+
+button {
+    background-color: #4CAF50;
+    color: white;
+    cursor: pointer;
+    border: none;
+}
+
+button:hover {
+    background-color: #45a049;
+}
+
+#todo-list {
+    padding-left: 0; /* 移除 ul 預設的左邊距 */
+    list-style: none; /* 移除點點 */
+}
+
+.todo-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 10px;
+    padding: 12px 20px; /* 稍微加寬內襯 */
+    border: 1px solid #eee;
+    border-radius: 6px; /* 加上圓角 */
+    background-color: #f9f9f9;
+    cursor: pointer; /* 優化：讓使用者知道這可以點擊 */
+    user-select: none; /* 優化：防止雙擊刪除時選取到文字藍色一塊 */
+    transition: background-color 0.2s; /* 讓變色有平滑效果 */
+}
+
+.todo-item:hover {
+    background-color: #f1f1f1; /* 滑鼠移上去時變色 */
+}
+
+.completed {
+    text-decoration: line-through;
+    color: #ccc;
+    background-color: #fafafa;
+}
